@@ -1,0 +1,14 @@
+zone                = "ru-central1-a"
+network_name        = "future-2-0-network"
+subnet_name         = "future-2-0-subnet"
+subnet_cidr         = ["192.168.10.0/24"]
+image_family        = "ubuntu-2204-lts"
+vm_name             = "future-2-0-vm"
+platform_id         = "standard-v3"
+vm_cores            = 2
+vm_memory           = 4
+disk_size           = 20
+disk_type           = "network-ssd"
+enable_nat          = true
+ssh_user            = "ubuntu"
+ssh_public_key_path = "~/.ssh/id_ed25519.pub"
